@@ -16,7 +16,7 @@ lwf lwf-demo
 ```
 
 ## Convert all Flash contents with latest swf2lwf converter.
-1. Move to "flash" folder. There are no "*.lwfdata".
+1. Move to "lwf-demo/flash" folder. There are no "*.lwfdata".
 ```
 MyFolder $: cd lwf-demo/flash/
 MyFolder $: ls
@@ -31,6 +31,16 @@ MyFolder $: sh batch-convert.sh
 MyFolder $: ls
 gree_logo.fla gree_logo.swf gree_logo.lwfdata
 ```
-## Launch Web server
 
+## Launch Web server
+1. Move to "lwf-demo/html5" folder.
+2. Launch simple HTTP server.
+```
+python -m SimpleHTTPServer
+```
+3. Open Chrome. http://0.0.0.0:8888/
+```
+NOTE: We recommend you to play examples on Chrome browser.
+```
 ## Play examples.
+3. 
