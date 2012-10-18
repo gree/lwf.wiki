@@ -5,7 +5,7 @@ Welcome to the LWF - Lightweight SWF wiki!
 
 # Quick Start
 ##For Unity
-- [ForUnity](http://github.com/gree/lwf/wiki/en/ForUnity)
+- [ForUnity](http://github.com/gree/lwf/wiki/ForUnity)
 
 ## For HTML5
-- [ForHTML5](http://github.com/gree/lwf/wiki/en/ForHTML5)
+- [ForHTML5](http://github.com/gree/lwf/wiki/ForHTML5)
