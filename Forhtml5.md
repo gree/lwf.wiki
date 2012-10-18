@@ -9,7 +9,11 @@ git clone git@github.com:gree/lwf.git
 ```
 git clone git@github.com:gree/lwf-demo.git
 ```
-
+4. Set up is completed
+```
+MyFolder $: ls
+lwf lwf-demo
+```
 ## Convert all Flash contents with latest swf2lwf converter.
 
 ## Launch Web server
