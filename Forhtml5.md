@@ -38,7 +38,7 @@ gree_logo.fla gree_logo.swf gree_logo.lwfdata
 ```
 python -m SimpleHTTPServer
 ```
-3. Open Chrome. http://0.0.0.0:8888/
+3. Open Chrome. http://0.0.0.0:8000/
 ```
 NOTE: We recommend you to play examples on Chrome browser.
 ```
