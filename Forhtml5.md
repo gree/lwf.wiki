@@ -51,3 +51,4 @@ NOTE: We recommend you to play examples on Chrome browser.
 1. Open your first example on HTML5.
 http://0.0.0.0:8000/lwf-demo/html5/basic/movie_translate.html
 
+1. You can find other examples in http://0.0.0.0:8000/lwf-demo/html5/basic
