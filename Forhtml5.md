@@ -33,7 +33,11 @@ gree_logo.fla gree_logo.swf gree_logo.lwfdata
 ```
 
 ## Launch Web server
-1. Move to "lwf-demo/html5" folder.
+1. Move to top folder.
+```
+MyFolder $: ls
+lwf lwf-demo
+```
 2. Launch simple HTTP server.
 ```
 python -m SimpleHTTPServer
