@@ -46,6 +46,7 @@ python -m SimpleHTTPServer
 ```
 NOTE: We recommend you to play examples on Chrome browser.
 ```
+
 ## Play examples.
 1. Open your first example on HTML5.
 ```
