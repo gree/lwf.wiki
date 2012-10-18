@@ -1,1 +1,1 @@
-Welcome to the lwf wiki!
+Welcome to the LWF - Lightweight SWF wiki!
