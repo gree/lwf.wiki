@@ -1,6 +1,6 @@
 # LWF for HTML5
 ## Setup
-1. Move to proper folder
+1. Move to proper folder.
 2. Clone lwf repository
 ```
 git clone git@github.com:gree/lwf.git
