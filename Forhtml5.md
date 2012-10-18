@@ -46,5 +46,8 @@ python -m SimpleHTTPServer
 ```
 NOTE: We recommend you to play examples on Chrome browser.
 ```
+4. Open first movie.
+http://0.0.0.0:8000/lwf-demo/html5/basic/movie_translate.html
+
 ## Play examples.
 3. 
