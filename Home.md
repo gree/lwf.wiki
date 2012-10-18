@@ -1,2 +1,2 @@
 Welcome to the LWF - Lightweight SWF wiki!
-[[English]]/[[Japanese]]
+[[Home-Japanese|Japanese]]
