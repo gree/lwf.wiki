@@ -29,7 +29,7 @@ MyFolder $: sh batch-convert.sh
 3. Convert completed. "*.lwfdata" will be generated.
 ```
 MyFolder $: ls
-gree_logo.fla gree_logo.swf gree_logo.lwfdata
+batch_convert.sh gree_logo.fla gree_logo.swf gree_logo.lwfdata
 ```
 
 ## Launch Web server
