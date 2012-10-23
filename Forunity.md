@@ -89,3 +89,5 @@ public class Simple : LWFObject {
 5. Create a GameObject, and attach the "Simple" script to the newly created GameObject.
 6. Play the scene.
 7. Click "Scene" tab. You can see the icon is displayed properly. Please adjust "Main Camera" properly for displaying the icon properly in "Game" tab.
+
+![Animal Days](http://gree.github.com/lwf-demo/images/unity_lwf_result.png)
