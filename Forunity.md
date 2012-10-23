@@ -33,4 +33,9 @@ lwf $: ls
 Rakefile           lwf.dll.mdb        lwf_editor.dll.mdb
 lwf.dll            lwf_editor.dll
 ```
-1. Create you new 
+3. Create you new Unity project.
+4. Create 3 Unity's special folders in "Project" tab such as 
+ - Resources : You can access all resources in this "Resources" folder by using UnityEngine.Resources class
+ - Editor : Any scripts for Unity Editor should be under this folder.
+ - Plugins : Plugin folder.
+5. 
