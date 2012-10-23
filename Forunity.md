@@ -35,7 +35,16 @@ lwf.dll            lwf_editor.dll
 ```
 3. Create you new Unity project.
 4. Create 3 Unity's special folders in "Project" tab such as 
- - Resources : You can access all resources in this "Resources" folder by using UnityEngine.Resources class
- - Editor : Any scripts for Unity Editor should be under this folder.
- - Plugins : Plugin folder.
-5. 
+ - "Resources" : You can access all resources in this "Resources" folder by using UnityEngine.Resources class
+ - "Editor" : Any scripts for Unity Editor should be under this folder.
+ - "Plugins" : Plugin folder.
+5. Copy "lwf.dll" to your Unity project's "Plugins" folder. Copy "lwf_editor.dll" to your Unity project's "Editor" folder.
+
+1. Clone the "lwf-demo" project for getting example flash files.
+```
+git clone git@github.com:gree/lwf-demo.git
+``` 
+2. Copy "gree_logo.lwfdata" folders in "flash" folder to your Unity project's "Resources" folder.
+3. Open your Unity project's "Resources/gree_logo.lwfdata", and rename "gree_logo.lwf" to "gree_logo.bytes".
+ Remove gree_logo.* files except for gree_logo.bytes and gree_logo_0.png file.
+
