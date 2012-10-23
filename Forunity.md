@@ -5,7 +5,7 @@
 - http://unity3d.com/
 
 ### Play demo project.
-1. Clone "lwf-demo".
+1. Clone the "lwf-demo" project.
 ```
 git clone git@github.com:gree/lwf-demo.git
 ```
@@ -13,6 +13,24 @@ git clone git@github.com:gree/lwf-demo.git
 3. Open Project Wizard with "File -> Open Project...", and click "Open Other..." for choosing project directory.
 4. Select "lwf-demo/unity/basic" directory. The project will be opened successfully.
 5. Double-click "Simple" icon in the "Project" tab to open an example scene.
-6. Click "Play" button in the top of menu. You will see logo, animated building and buttons.]
+6. Click "Play" button in the top of menu. You will see logo, animated building and buttons.
 
 ### Make your own Unity project.
+1. Clone the "lwf" project.
+```
+git clone git@github.com:gree/lwf.git
+```
+2. Compile DLLs
+```
+lwf $: cd csharp/unity/build
+lwf $: rake
+
+(in /Users/github/lwf/csharp/unity/build)
+lwf.dll:
+lwf_editor.dll:
+
+lwf $: ls
+Rakefile           lwf.dll.mdb        lwf_editor.dll.mdb
+lwf.dll            lwf_editor.dll
+```
+1. Create you new 
