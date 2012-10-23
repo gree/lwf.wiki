@@ -14,4 +14,5 @@ git clone git@github.com:gree/lwf-demo.git
 4. Select "lwf-demo/unity/basic" directory. The project will be opened successfully.
 5. Double-click "Simple" icon in the "Project" tab to open an example scene.
 6. Click "Play" button in the top of menu. You will see logo, animated building and buttons.]
+
 ### Make your own Unity project.
