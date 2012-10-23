@@ -47,4 +47,41 @@ git clone git@github.com:gree/lwf-demo.git
 2. Copy "gree_logo.lwfdata" folders in "flash" folder to your Unity project's "Resources" folder.
 3. Open your Unity project's "Resources/gree_logo.lwfdata", and rename "gree_logo.lwf" to "gree_logo.bytes".
  Remove gree_logo.* files except for gree_logo.bytes and gree_logo_0.png file.
+4. Create new C# script file name "Simple". Update the file with following code.
+```
+using UnityEngine;
+using System.Collections;
 
+public class Simple : LWFObject {
+
+	void Start()
+	{
+		setLoader();
+		// #1 Show popup lwf/textures
+		Load("gree_logo.lwfdata/gree_logo", "gree_logo.lwfdata/");
+	}
+
+
+	void setLoader()
+	{
+		LWFObject.SetLoader(
+			lwfDataLoader:(name) => {
+				TextAsset asset = Resources.Load(name) as TextAsset;
+				if (asset == null) {
+					return null;
+				}
+				return asset.bytes;
+			},
+			textureLoader:(name) => {
+				Texture2D texture = Resources.Load(name) as Texture2D;
+				if (texture == null) {
+					return null;
+				}
+				return texture;
+			}
+		);
+	}
+}
+```
+
+5. Create a GameObject, and attach the "Simple" script to the newly created GameObject.
