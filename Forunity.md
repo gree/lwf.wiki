@@ -38,12 +38,14 @@ lwf.dll            lwf_editor.dll
  - "Resources" : You can access all resources in this "Resources" folder by using UnityEngine.Resources class
  - "Editor" : Any scripts for Unity Editor should be under this folder.
  - "Plugins" : Plugin folder.
-5. Copy "lwf.dll" to your Unity project's "Plugins" folder. Copy "lwf_editor.dll" to your Unity project's "Editor" folder.
+5. Copy the "lwf.dll" file to your Unity project's "Plugins" folder. Copy the "lwf_editor.dll" file to your Unity project's "Editor" folder.
+6. Copy "shaders" folder in 
 
 1. Clone the "lwf-demo" project for getting example flash files.
 ```
 git clone git@github.com:gree/lwf-demo.git
-``` 
+```
+
 2. Copy "gree_logo.lwfdata" folders in "flash" folder to your Unity project's "Resources" folder.
 3. Open your Unity project's "Resources/gree_logo.lwfdata", and rename "gree_logo.lwf" to "gree_logo.bytes".
  Remove gree_logo.* files except for gree_logo.bytes and gree_logo_0.png file.
@@ -85,3 +87,5 @@ public class Simple : LWFObject {
 ```
 
 5. Create a GameObject, and attach the "Simple" script to the newly created GameObject.
+6. Play the scene.
+7. Click "Scene" tab. You can see the icon is displayed properly. Please adjust "Main Camera" properly for displaying the icon properly in "Game" tab.
