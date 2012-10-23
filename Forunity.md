@@ -39,7 +39,9 @@ lwf.dll            lwf_editor.dll
  - "Editor" : Any scripts for Unity Editor should be under this folder.
  - "Plugins" : Plugin folder.
 5. Copy the "lwf.dll" file to your Unity project's "Plugins" folder. Copy the "lwf_editor.dll" file to your Unity project's "Editor" folder.
-6. Copy "shaders" folder in 
+6. Copy "shaders" folder in "csharp/unity" folder to your Unity project's "Resources" folder. Installation is completed.
+
+![Animal Days](http://gree.github.com/lwf-demo/images/unity_lwf_installation_is_completed.png)
 
 1. Clone the "lwf-demo" project for getting example flash files.
 ```
@@ -49,6 +51,9 @@ git clone git@github.com:gree/lwf-demo.git
 2. Copy "gree_logo.lwfdata" folders in "flash" folder to your Unity project's "Resources" folder.
 3. Open your Unity project's "Resources/gree_logo.lwfdata", and rename "gree_logo.lwf" to "gree_logo.bytes".
  Remove gree_logo.* files except for gree_logo.bytes and gree_logo_0.png file.
+
+![Animal Days](http://gree.github.com/lwf-demo/images/unity_lwf_resources_rename.png)
+
 4. Create new C# script file name "Simple". Update the file with following code.
 ```
 using UnityEngine;
