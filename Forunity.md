@@ -86,7 +86,7 @@ public class Simple : LWFObject {
 6. Play the scene.
 7. Click "Scene" tab. You can see the icon is displayed properly. Please adjust "Main Camera" properly for displaying the icon properly in "Game" tab.
 
-![Animal Days](http://gree.github.com/lwf-demo/images/unity_lwf_result.png)
+![Animal Days](http://gree.github.com/lwf-demo/images/unity_lwf_helloWorld_result.png)
 
 8. You can find completed scene in https://github.com/gree/lwf-demo/tree/master/unity as well.
 
