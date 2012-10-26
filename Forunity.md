@@ -17,7 +17,7 @@ git clone git@github.com:gree/lwf-demo.git
 
 ### Make your own Unity project.
 Step by step video is uploaded for easy understanding. 
-http://youtu.be/IiGuXNddjx4?hd=1 
+ http://youtu.be/A_AhTosm1NU
 
 1. Clone the "lwf" project.
 ```
