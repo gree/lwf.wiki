@@ -32,7 +32,7 @@ git clone git@github.com:gree/lwf.git
  4. Copy "csharp/unity/wrapper" folder to "Plugins" folder.
  6. Copy "csharp/unity/shader" folder to "Resources" Editor.
 
-![Animal Days](http://gree.github.com/lwf-demo/images/unity_lwf_installation_is_completed.png)
+![Animal Days](http://gree.github.com/lwf-demo/images/unity_lwf_installation_is_done.png)
 
 1. Clone the "lwf-demo" project for getting example flash files.
 ```
