@@ -20,26 +20,17 @@ git clone git@github.com:gree/lwf-demo.git
 ```
 git clone git@github.com:gree/lwf.git
 ```
-2. Compile DLLs
-```
-lwf $: cd csharp/unity/build
-lwf $: rake
-
-(in /Users/github/lwf/csharp/unity/build)
-lwf.dll:
-lwf_editor.dll:
-
-lwf $: ls
-Rakefile           lwf.dll.mdb        lwf_editor.dll.mdb
-lwf.dll            lwf_editor.dll
-```
 3. Create you new Unity project.
 4. Create 3 Unity's special folders in "Project" tab such as 
  - "Resources" : You can access all resources in this "Resources" folder by using UnityEngine.Resources class
  - "Editor" : Any scripts for Unity Editor should be under this folder.
  - "Plugins" : Plugin folder.
-5. Copy the "lwf.dll" file to your Unity project's "Plugins" folder. Copy the "lwf_editor.dll" file to your Unity project's "Editor" folder.
-6. Copy "shaders" folder in "csharp/unity" folder to your Unity project's "Resources" folder. Installation is completed.
+5. Copy the proper lwf folders to proper Unity's folder.
+ 1. Copy "csharp/unity/editor" folder to "Editor" Editor.
+ 2. Copy "csharp/core" folder to "Plugins" folder
+ 3. Copy "csharp/unity/renderer" folder to "Plugins" folder.
+ 4. Copy "csharp/unity/wrapper" folder to "Plugins" folder.
+ 6. Copy "csharp/unity/shader" folder to "Resources" Editor.
 
 ![Animal Days](http://gree.github.com/lwf-demo/images/unity_lwf_installation_is_completed.png)
 
@@ -98,3 +89,28 @@ public class Simple : LWFObject {
 ![Animal Days](http://gree.github.com/lwf-demo/images/unity_lwf_result.png)
 
 8. You can find completed scene in https://github.com/gree/lwf-demo/tree/master/unity as well.
+
+### Optional: Use DLL
+```
+NOTE:
+ You can use DLLs instead of C# code with following steps. Please note that debugging will be much difficult when dlls are used.
+```
+1. Compile DLLs
+```
+lwf $: cd csharp/unity/build
+lwf $: rake
+
+(in /Users/github/lwf/csharp/unity/build)
+lwf.dll:
+lwf_editor.dll:
+
+lwf $: ls
+Rakefile           lwf.dll.mdb        lwf_editor.dll.mdb
+lwf.dll            lwf_editor.dll
+```
+4. Create 3 Unity's special folders in "Project" tab such as 
+ - "Resources" : You can access all resources in this "Resources" folder by using UnityEngine.Resources class
+ - "Editor" : Any scripts for Unity Editor should be under this folder.
+ - "Plugins" : Plugin folder.
+5. Copy the "lwf.dll" file to your Unity project's "Plugins" folder. Copy the "lwf_editor.dll" file to your Unity project's "Editor" folder.
+6. Copy "shaders" folder in "csharp/unity" folder to your Unity project's "Resources" folder. Installation is completed.
