@@ -16,6 +16,9 @@ git clone git@github.com:gree/lwf-demo.git
 6. Click "Play" button in the top of menu. You will see logo, animated building and buttons.
 
 ### Make your own Unity project.
+Step by step video is uploaded for easy understanding. ![Animal Days](http://s.ytimg.com/yts/img/pixel-vfl3z5WfW.gif)
+http://youtu.be/IiGuXNddjx4?hd=1 
+
 1. Clone the "lwf" project.
 ```
 git clone git@github.com:gree/lwf.git
