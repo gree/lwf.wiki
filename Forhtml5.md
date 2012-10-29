@@ -31,7 +31,8 @@ MyFolder $: sh batch-convert.sh
 MyFolder $: ls
 batch_convert.sh gree_logo.fla gree_logo.swf gree_logo.lwfdata
 ```
-# Check behavior.
+
+# Open HTML file in browser.
 1. Open Chrome with " --allow-file-access-from-files" option.
 - osx: open -a 'Google Chrome' --args --allow-file-access-from-files
 - win: start chrome --allow-file-access-from-files
