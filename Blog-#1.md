@@ -19,9 +19,9 @@ You might want to say "Hmm, taking animation data from SWF and play it. My colle
 That’s right.
 
 However, there are following special features for LWF. 
-* Resize the image at run time. Although only one SWF data for non-Retina is prepared, it can be readable for images of both Retina and non-Retina. 
-* Work for texture sheet. The converter reads TexturePacker JSON file.
-* Game friendly APIs. 
+* Resize the image at run time. Although only one SWF data for non-Retina is prepared, it can read images both Retina and non-Retina.
+* Work with texture sheets. The converter reads TexturePacker JSON file.
+* Game friendly APIs.
 * Features for only HTML5 version: Embedded JavaScript handling 
  
 **Features for HTML5 version: Embedded JavaScript handling**. I wrote it twice because it’s important.
