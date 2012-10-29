@@ -31,7 +31,7 @@ However, there are following special features for LWF.
 For example, write the following codes for action script.
 
 ```
-this gotoAndPlay ("run");
+this.gotoAndPlay("run");
 ```
 
 Write the following code for embedded JavaScript in LWf. 
