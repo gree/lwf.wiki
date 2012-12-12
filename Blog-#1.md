@@ -2,7 +2,7 @@
 > “LWF” uses an animation engine based on a unique file format to render animation data converted from Flash content playable on Unity and HTML5.
 > Usage example of  “LWF” in “Animal Days”
 
-![screenshot](http://www.gree.co.jp/news/press/assets_c/2012/10/04-thumb-295xauto-735.jpg)
+![screenshot](http://corp.gree.net/jp/en/news/press/2012/1018-01/01.jpg)
  
 Isn't it good?
 
