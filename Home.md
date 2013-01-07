@@ -21,4 +21,4 @@
 - Key Classes
  - [LWF.LWF](http://gree.github.com/lwf-demo/docs-csharp/class_l_w_f_1_1_l_w_f.html): LWF.LWF handles LWF.
  - [LWF.Movie](http://gree.github.com/lwf-demo/docs-csharp/class_l_w_f_1_1_movie.html): LWF.Movie handles MovieClip.
- - [LWF.LWFObject](http://gree.github.com/lwf-demo/docs-csharp/class_l_w_f_object.html): LWF.LWFObject is derived from Uniy's GameObject.
+ - [LWF.LWFObject](http://gree.github.com/lwf-demo/docs-csharp/class_l_w_f_object.html): LWF.LWFObject is derived from Unity's GameObject.
