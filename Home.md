@@ -7,6 +7,8 @@
  - [ForUnity](http://github.com/gree/lwf/wiki/ForUnity)
 - Renderer Comparison
  - [RendererComparison](http://github.com/gree/lwf/wiki/RendererComparison)
+- Comparison With Others
+ - [ComparisonWithOthers](http://github.com/gree/lwf/wiki/ComparisonWithOthers)
 
 ## FLASH production guideline
 - LWF can use FLASH animation that obeys following production guideline, only. Please take a look this production guideline.
