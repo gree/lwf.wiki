@@ -1,3 +1,4 @@
+### LWF features and their support in LWF renderers.
 |Feature              |Description  |HTML5<br>CSS|HTML5<br>Canvas|HTML5<br>WebGL|Unity<br>DrawMesh|Unity<br>CombinedMesh|
 |:--------------------|:------------|:-------:|:----------:|:---------:|:------------:|:----------------:|
 | Embedded JavaScript |[like createJS ToolKit](https://github.com/gree/lwf/wiki/Blog-%231)|✓        |✓           |✓          |              |                  |
