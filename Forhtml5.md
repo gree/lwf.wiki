@@ -24,7 +24,7 @@ batch_convert.sh gree_logo.fla gree_logo.swf
 ```
 2. Execute batch convert shell script.
 ```
-MyFolder $: sh batch-convert.sh
+MyFolder $: sh batch_convert.sh
 ```
 3. Convert completed. "*.lwfdata" will be generated.
 ```
