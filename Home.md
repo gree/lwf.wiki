@@ -5,6 +5,8 @@
  - [LWF Loader](http://gree.github.io/lwf-loader/)
 - Unity
  - [ForUnity](http://github.com/gree/lwf/wiki/ForUnity)
+- Cocos2d-x
+ - [Hello-LWF-Cocos2d-x](https://github.com/splhack/Hello-LWF-Cocos2d-x)
 - iOS UIKit
  - [Hello-LWF-UIKit](https://github.com/splhack/Hello-LWF-UIKit)
 
