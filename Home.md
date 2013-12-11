@@ -2,7 +2,7 @@
 ![LWF - Lightweight SWF ](http://gree.github.com/lwf-demo/images/LWF-logo.png)
 ## Quick Start/ Setup
 - HTML5
- - [ForHTML5](http://github.com/gree/lwf/wiki/ForHTML5)
+ - [LWF Loader](http://gree.github.io/lwf-loader/)
 - Unity
  - [ForUnity](http://github.com/gree/lwf/wiki/ForUnity)
 - iOS UIKit
