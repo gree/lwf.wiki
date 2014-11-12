@@ -6,6 +6,6 @@
 | Vertex Alpha        |Transparency |✓           |✓              |✓             |✓                     |✓                |✓                    |✓        |✓        |
 | Vertex Color        |Color change "%" parts in the details,<br>"+" parts are not supported| | |✓ |✓  |✓                |✓                    |✓        |         |
 | Vertex Additional Color|Color change| | |✓ |  |✓                |✓                    |        |         |
-| Additive Blending   |Blend Mode Add| |✓ |✓ |                   |✓                 |                     |✓         |         |
+| Additive Blending   |Blend Mode Add| |✓ |✓ |                   |✓                 |                     |✓         |✓         |
 | Mask                |Blend Mode Erase/Layer|partly supported<br>(a rectangle only)|✓ |✓ | | |       |✓         |         |
 
